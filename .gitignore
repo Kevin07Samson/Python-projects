@@ -8,3 +8,7 @@ __pycache__/
 
 # OS files
 .DS_Store
+
+browser.json
+headers.json
+headers.txt
